@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroMart – Product Price List</title>
+    <style>
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f0f0f0;
+        }
+        img {
+            width: 100px;
+            height: auto;
+        }
+        tfoot td {
+            text-align: right;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align: center;">ElectroMart – Product Price List</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Stock</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <img src="https://i5.walmartimages.com/seo/SAMSUNG-Galaxy-A14-5G-A-Series-Cell-Phone-Factory-Unlocked-Android-Smartphone-64GB-w-Expandable-Storage-Long-Battery-Life-13MP-Camera-6-6-Infinite-Di_0869fa2e-4cec-43fe-a7fe-4ecabd3b6663.9a05c89ab247f5c7dedc4b7bd94e32a8.jpeg" alt="Samsung Galaxy A14 smartphone">
+                    Samsung Galaxy A14
+                </td>
+                <td rowspan="2">Mobile</td>
+                <td>$250</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111872_iphone13-colors-480.png" alt="iPhone 13 in various colors">
+                    iPhone 13
+                </td>
+                <td>$799</td>
+                <td>No</td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="https://m.media-amazon.com/images/I/41hP-zXSP0L._AC_UF894,1000_QL80_.jpg" alt="HP 15 Laptop">
+                    HP Laptop 15
+                </td>
+                <td rowspan="2">Laptop</td>
+                <td>$650</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="https://i.ebayimg.com/images/g/EGUAAOSwSWhjxdjA/s-l1200.jpg" alt="MacBook Pro laptop">
+                    MacBook Pro
+                </td>
+                <td>$1200</td>
+                <td>No</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4">Total Products: 4</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>
